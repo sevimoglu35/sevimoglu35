@@ -84,8 +84,3 @@ Web · Mobil · Gömülü Sistem · IoT · Kiosk · SaaS
 
 Proje, teklif ve iş birliği için: **[hakansevimoglu.net](https://hakansevimoglu.net)** · WhatsApp **0530 329 39 58**
 
-<div align="center">
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=sevimoglu35&show_icons=true&hide_border=true&count_private=true)
-
-</div>
